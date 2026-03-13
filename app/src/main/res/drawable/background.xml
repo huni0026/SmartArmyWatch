@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+
+    <!-- 1) 베이스: 어두운 노란색 -->
+    <path
+        android:fillColor="#6A5200"
+        android:pathData="M0,0 H240 V240 H0 Z" />
+
+    <!-- 2) 은은한 중앙 하이라이트(큰 원) -->
+    <path
+        android:fillColor="#FFD54A"
+        android:fillAlpha="0.12"
+        android:pathData="
+            M120,18
+            C177,18 222,63 222,120
+            C222,177 177,222 120,222
+            C63,222 18,177 18,120
+            C18,63 63,18 120,18
+            Z" />
+
+    <!-- 4) 중앙: 심플 링(센서/스캔 느낌) -->
+    <path
+        android:fillColor="#111111"
+        android:fillAlpha="0.20"
+        android:pathData="
+            M120,58
+            C155,58 182,85 182,120
+            C182,155 155,182 120,182
+            C85,182 58,155 58,120
+            C58,85 85,58 120,58
+            Z" />
+    <path
+        android:fillColor="#6A5200"
+        android:fillAlpha="1.0"
+        android:pathData="
+            M120,72
+            C147,72 168,93 168,120
+            C168,147 147,168 120,168
+            C93,168 72,147 72,120
+            C72,93 93,72 120,72
+            Z" />
+
+
+
+    <!-- 6) 노드 연결선(아주 얇게, 과하지 않게) -->
+    <path
+        android:fillColor="#111111"
+        android:fillAlpha="0.14"
+        android:pathData="M120,74 L120,92 L120,92 Z" />
+    <path
+        android:fillColor="#111111"
+        android:fillAlpha="0.14"
+        android:pathData="M81,123 L100,123 L100,123 Z" />
+    <path
+        android:fillColor="#111111"
+        android:fillAlpha="0.14"
+        android:pathData="M140,123 L159,123 L159,123 Z" />
+
+
+
+</vector>
