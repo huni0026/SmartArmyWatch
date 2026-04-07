@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSHealthShareUsageDescription</key>
+	<string>데모에서 심박수를 표시하기 위해 심박 데이터를 읽습니다.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>데모에서 심박수를 표시하기 위해 심박 데이터를 사용합니다.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>BLE 비콘 스캔 데모에 사용합니다.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>bluetooth-central</string>
+	</array>
+</dict>
+</plist>
